@@ -1,20 +1,20 @@
 {
-  "name": "transformations",
-  "package": "transformations",
-  "version": "1.0.0",
-  "title": "مكتبة transformations — مكتبة transformations للغة APL للغة APL",
-  "description": "مكتبة transformations للغة APL. كلمات عربية للغة APL تلف حزمة transformations.",
-  "entry": "transformations_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "transformations"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "transformations"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-transformations"
+ "name": "transformations",
+ "package": "transformations",
+ "version": "1.0.0",
+ "title": "مكتبة transformations للغة APL",
+ "description": "مكتبة transformations للغة APL. كلمات عربية للغة APL تلف حزمة transformations.",
+ "entry": "transformations_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "transformations"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "transformations"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-transformations"
 }
